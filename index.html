@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NightOwl Studios | Web Design & Development</title>
+    <meta name="description"
+        content="NightOwl Studios creates stunning, modern websites for small businesses. Custom web design, development, and hosting solutions.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="glow-cursor"></div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon">👨‍💻</span>
+            <span class="logo-text">Chris<span class="accent">Gambino</span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="btn-primary" id="cta-nav">Let's Talk</button>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-glow glow-1"></div>
+        <div class="hero-glow glow-2"></div>
+        <div class="hero-content">
+            <div class="badge">🚀 Professional Web Designer</div>
+            <h1>I Build Websites <br>That <span class="gradient-text">Win Customers</span></h1>
+            <p class="hero-sub">I create stunning, high-converting websites for small businesses. I handle everything —
+                design,
+                development, hosting, and launch. You focus on your business.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary btn-large" id="see-work-btn">See My Work</button>
+                <button class="btn-ghost btn-large"
+                    onclick="document.querySelector('#contact').scrollIntoView()">Contact Me</button>
+            </div>
+            <div class="trust-strip">
+                <div class="trust-item">
+                    <span class="trust-num">7+</span>
+                    <span class="trust-label">Demos Available</span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <span class="trust-num">100%</span>
+                    <span class="trust-label">Custom Design</span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <span class="trust-num">24hr</span>
+                    <span class="trust-label">Turnaround</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="services-section">
+        <div class="section-header">
+            <p class="section-tag">Services</p>
+            <h2>Quality Website Creation & Design</h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card highlight-card">
+                <div class="service-icon">🎨</div>
+                <h3>Web Designer</h3>
+                <p>Professional design tailored to your business brand. I focus on creating a unique look that stands
+                    out from competitors.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Website Creation</h3>
+                <p>Full-scale development from scratch. Fast, responsive, and optimized for all devices. I turn your
+                    ideas into a live website.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🏷️</div>
+                <h3>Pricing: N/A</h3>
+                <p>Pricing varies based on the complexity and features of your project. Contact me for a custom quote
+                    tailored to your needs.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="work-section">
+        <div class="section-header">
+            <p class="section-tag">My Portfolio</p>
+            <h2>Recent Projects</h2>
+        </div>
+        <div class="work-grid">
+            <div class="work-card">
+                <div class="work-img">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Bakery website">
+                    <div class="work-overlay">
+                        <span class="work-category">Food & Beverage</span>
+                    </div>
+                </div>
+                <div class="work-info">
+                    <h3>Sweet Confetti Bakery</h3>
+                    <p>Custom cupcake shop website with online ordering</p>
+                </div>
+            </div>
+            <div class="work-card">
+                <div class="work-img">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Pet grooming website">
+                    <div class="work-overlay">
+                        <span class="work-category">Pet Services</span>
+                    </div>
+                </div>
+                <div class="work-info">
+                    <h3>Pretty Whiskers Grooming</h3>
+                    <p>Luxury pet grooming salon with appointment booking</p>
+                </div>
+            </div>
+            <div class="work-card">
+                <div class="work-img">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038024a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Croissant website">
+                    <div class="work-overlay">
+                        <span class="work-category">Bakery</span>
+                    </div>
+                </div>
+                <div class="work-info">
+                    <h3>Croix Artisan Pastries</h3>
+                    <p>French-inspired bakery with full product menu</p>
+                </div>
+            </div>
+            <div class="work-card">
+                <div class="work-img">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Restaurant website">
+                    <div class="work-overlay">
+                        <span class="work-category">Restaurant</span>
+                    </div>
+                </div>
+                <div class="work-info">
+                    <h3>Chelle's Kitchen</h3>
+                    <p>Homestyle meal ordering with full menu system</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-content">
+            <p class="section-tag">Let's Talk</p>
+            <h2>Ready to Get Your Business Online?</h2>
+            <p>Send me a message and I'll get back to you within 24 hours with a free mockup of your website — no
+                commitment required.</p>
+            <div class="contact-methods">
+                <div class="contact-item">
+                    <span>📧</span> midrodney@gmail.com
+                </div>
+                <div class="contact-item">
+                    <span>📍</span> Available Nationwide (Remote)
+                </div>
+            </div>
+        </div>
+        <form class="contact-form" id="contact-form" action="https://formspree.io/f/mzdjbrka" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" name="business" placeholder="Your Business Name">
+            <textarea name="message" placeholder="Tell us about your project..." rows="4"></textarea>
+            <button type="submit" class="btn-primary btn-large" style="width:100%;">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-icon">👨‍💻</span>
+                    <span class="logo-text">Chris<span class="accent">Gambino</span></span>
+                </div>
+                <p>Building beautiful websites that help small businesses grow. Designed by Chris.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#services">Services</a>
+                <a href="#work">Portfolio</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Chris Gambino. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
